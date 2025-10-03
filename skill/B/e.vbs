@@ -1,0 +1,1 @@
+application.gui.ProcessCommand 32864'keyBindTables.AddKeyBinding "E","Edit->Delete",0,1
