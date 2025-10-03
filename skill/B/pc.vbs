@@ -1,0 +1,1 @@
+application.gui.processkeyin "pd c"

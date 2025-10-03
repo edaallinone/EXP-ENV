@@ -1,0 +1,1 @@
+application.gui.ProcessCommand 34166'Edit->Distance
