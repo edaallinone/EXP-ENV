@@ -1,0 +1,336 @@
++&File
+	&New... : 57600
+	&Open... : 57601
+	&Close : 57602
+	New Script &Form... : 33811
+	Open Script For&m... : 33812
+	&Save : 57603
+	S&ave Copy... : 32949
+	P&rint Setup... : 57606
+	Print Previe&w : 57609
+	&Print... : 57607
+	File &Viewer... : 32942
+	&Job Wizard... : 32948
+	Split Design... : 33695
+	Join Design... : 33694
+	Update From Other Partitions... : 33716
+	&Import
+		&ASCII... : 32947
+		D&rill... : 33801
+		&DXF... : 32943
+		EDIF &Netlist... : 32945
+		&IDF... : 33233
+		I&FF... : 33551
+		&Gerber... : 33742
+	&Export
+		&ASCII... : 32941
+		&DXF... : 32937
+		&General Interfaces... : 32940
+		GD&SII... : 33763
+		&IDF... : 33234
+		I&FF... : 33550
+		IPC-D-356&B... : 32938
+	E&xit : 57665
+
++&Edit
+	&Undo : 57643
+	R&edo : 57644
+	&Copy to Clipboard : 57634
+	Select A&ll : 57642
+	Add to &Select Set
+		&Action Keys : 32900
+		Fixed &Parts : 32903
+		Fixed &Traces : 32904
+		Fixed &Vias : 32905
+		Fixed Test Po&ints : 32861
+		Se&mi-Fixed Traces : 33670
+		Unfixed Pa&rts : 32915
+		&Unfixed Traces : 32913
+		Unfi&xed Vias : 32914
+		Un&fixed Test Points : 32862
+		&Locked Parts : 32907
+		Lo&cked Traces : 33275
+		Loc&ked Vias : 32908
+		Locked Test Points : 33454
+		Partly &Selected Nets : 32910
+		&Highlighted Items : 32906
+		&Ordered Nets : 32909
+		&Differential Pairs : 32902
+		Tuned &Nets : 32912
+		Spacers : 33617
+		Traces &with Spacers : 33696
+		&Breakout Traces : 32901
+		T&eardrops : 32911
+		&Groups : 33431
+		Target Areas : 60770
+	Circuit Move && Copy... : 34083
+	Paste From Layout Clipboard : 34116
+	&Find... : 57636
+	F&ind Next Open Netline : 33439
+	Re&view
+		Design &Status... : 32895
+		&Hazards... : 32777
+		Measure
+			Minimum Distance : 34167
+			Distance : 34166
+		&Padstack... : 33276
+	&Place
+		&Action Keys : 32874
+		Actual Plane Shape : 34051
+		&Board Outline : 32876
+		&Contour : 32879
+		&Fiducial... : 32882
+		&Mounting Hole... : 32884
+		Manufactur&ing Outline : 33817
+		Ori&gin... : 33229
+		Con&ductive Shape : 33644
+		Copper Balancing S&hape : 33735
+		&Detailed View : 33746
+		DRC &Window : 32880
+		P&lacement Obstruct : 32886
+		Plane No Connect &Area : 32887
+		Pla&ne Obstruct : 33219
+		Plane &Shape : 32888
+		&Room : 32883
+		Ro&ute Border : 32889
+		Route &Obstruct : 32890
+		Ru&le Area : 33496
+		T&est Point Obstruct : 33210
+		Tie leg : 34052
+		&Via... : 33227
+		Par&t... : 33038
+		Test &Points : 33090
+	&Modify
+		Edit Selected Ce&ll... : 33472
+		Edit &Spare Part Number... : 33228
+		Pa&dstack Processor... : 32869
+		Flatten Reusable Block : 59425
+		&Allow Cell Graphic Edits : 33805
+	Fi&x : 32866
+	Semi Fix : 33435
+	U&nfix : 32916
+	L&ock : 32868
+	Unloc&k : 32919
+	&Highlight : 32867
+	Unhighli&ght : 32917
+	Unhighlight &All : 32918
+	&Delete : 32864
+	Delete all &Traces and Vias : 32865
+	P&roperties... : 32892
+
++&View
+	&Display Control... : 33127
+	Fit &Board : 33129
+	Fit &Selected : 33131
+	Fit &All : 33128
+	&Toolbars
+		&Standard : 33149
+		&Place : 33147
+		&Route : 33148
+		Di&mension : 33168
+		&Draw : 33170
+		&Snap : 59421
+		&Measure : 59993
+		&Utilities : 33150
+		&Keyin Command : 33278
+		Miscellaneous : 33189
+		&Customize... : 33145
+	Action &Key Bar : 33132
+	Status Ba&r : 59393
+	&Design Path : 59399
+	&X - Y Readout : 33434
+	&Mouse Mapping
+		&Default : 33641
+		&Alternate : 33642
+		&Middle Button Strokes : 33643
+	&Previous View : 33141
+	&Next View : 33135
+
++&Setup
+	Library &Manager... : 33099
+	Lib&rary Services... : 33285
+	Padstac&k Editor... : 33186
+	&Material / Process Editor... : 40046
+	Cell E&ditor... : 33185
+	P&art Editor... : 33187
+	&ICX Pro Model Setup
+		SI Library Search &Paths... : 40038
+		&IBIS Model Browser... : 33842
+		&Visual IBIS Editor... : 40014
+		Quick Model &Wizard... : 40013
+	&Setup Parameters... : 33104
+	&Editor Control... : 33096
+	&Dimension Parameters... : 33529
+	Net &Classes and Clearances... : 33100
+	Net &Properties... : 33101
+	&Constraints... : 33755
+	Em&bedded
+		&Planner... : 40045
+		&Optimizer... : 40044
+	Desig&n Entry... : 33123
+	Project &Integration... : 33102
+	Cross Pr&obe
+		&Setup : 33093
+		&Xplore : 33711
+	&Gerber Machine Format... : 33097
+	&Units Display... : 33107
+	Licensed Modules
+		&Design For Manufacture : 33452
+		&Advanced Technology Pro (EP) : 33470
+		&Advanced Technology Pro (Flex) : 33453
+		&Advanced Interconnect : 33448
+		&IFF Interface : 33650
+		&Reusable Block : 33449
+		&TeamPCB : 33451
+		Acquire Design for Fabrication : 59863
+		Release Design for Fabrication : 59864
+		Acquire FabLink XE : 33822
+		Release FabLink XE : 33823
+		Acquire FabLink XE Pro : 33824
+		Release FabLink XE Pro : 33825
+		Acquire Xtreme Design Session : 33843
+		Release Xtreme Design Session : 33844
+		Acquire Topology Planner : 60843
+		Release Topology Planner : 60844
+		Acquire Topology Router : 60841
+		Release Topology Router : 60842
+
++&Place
+	&Automatic
+		Swap/Rotate by &Cell Name... : 33026
+		&Swap by Part Number... : 33028
+	Place Parts and &Cells... : 33038
+	Polar Place... : 33467
+	Unplace Parts : 33049
+	Toggle Parametric... : 40047
+	Bus Path : 40001
+	&Swap Parts : 33045
+	&Move : 33035
+	Mo&ve Circuit : 33409
+	C&opy Circuit : 33436
+	&Push : 33039
+	Rotate &90 : 33041
+	Rotate &180 : 33040
+	Gro&up : 33412
+	Ungroup : 33413
+	Align L&eft : 33213
+	Align &Right : 33214
+	Align &Top : 33215
+	Align &Bottom : 33216
+	&Fix : 33031
+	U&nfix : 33047
+	&Lock : 33033
+	Unlock : 33048
+	Snap to &Grid : 33043
+
++&Route
+	&Interactive
+		&Action Keys : 33055
+		&Fanout : 33061
+		&Plow : 33064
+		&Tune : 33072
+		&Route : 33067
+		R&eroute : 33066
+		&Copy Trace : 33443
+		P&ush Trace : 33065
+		&Gloss : 33062
+		Toggle G&loss Mode : 33069
+	&Auto Route... : 33051
+	Netline Manipulation : 33441
+	Target Areas : 60767
+	&Swap
+		&Gates : 33044
+		P&ins : 33046
+		&Diff Pairs : 34111
+	T&eardrops && Breakout Traces
+		T&eardrops... : 33087
+		&Breakout Traces... : 33052
+		Dynamic Teardrops : 33556
+		Dynamic Breakout Traces : 33558
+	&Change Width... : 33053
+	&Modify Corners... : 33075
+	Hug Trace : 33721
+	Multiple Hug Traces : 40048
+	&Jumpers
+		&Place Jumper : 33074
+		&Modify Jumper : 33073
+	&Test Points
+		&Place : 33090
+		&Auto Assign... : 33089
+	Remove &Hanger : 33085
+	&Delete all Traces and Vias : 32865
+	Assign &Net Name... : 33050
+
++P&lanes
+	&Plane Parameters && Processor... : 33082
+	Place Plane &Shape : 32888
+	Plane Obstruct : 33219
+	Plane No Connect Area : 32887
+	&Routed Pins... : 33083
+	&Delete Plane Data/Actual Plane Shapes... : 33217
+	Co&pper Balancing
+		Place &Copper Balancing Shape : 33738
+		&Processor... : 33739
+		&Delete Copper Balancing Data... : 33740
+
++E&CO
+	&Forward Annotate : 32847
+	&Back Annotate : 33235
+	&Update Cells && Padstacks : 33447
+	Update &Materials &&  Processes : 40039
+	&Replace Cell... : 32859
+	&Last Ref Des Used... : 32849
+	Renumber Ref &Des... : 32858
+
++&Analysis
+	DRC &Window : 32880
+	Ba&tch DFF... : 15533
+	Batch &DRC... : 32769
+	Review &Hazards... : 32777
+	Targ&et Length/TOF Delay... : 33723
+	Verify Local to Central Library... : 32771
+	Verify Padstack Instance Changes... : 34198
+	Summary Reports
+		Longest to Shortest Nets : 33782
+		Nets Over Splits : 33810
+		Strongest to Weakest Coupling
+			Report by Spacing : 33783
+			Report by Parallelism Factor : 33784
+	Export To &ICX : 33523
+	Import From IC&X : 33553
+	Export To H&yperLynx : 33712
+	Export To XTK/&QE : 33713
+
++&Output
+	&Design Status... : 32895
+	&Gerber... : 33016
+	&NC Drill... : 33018
+	&Silkscreen Generator... : 33019
+	Mask Generator... : 59840
+	&PDF... : 33741
+	F&ablink XE... : 33816
+	&Variant Manager... : 33466
+	Neutra&l File... : 33773
+	&ODB++... : 33017
+	ODBG &Interface... : 33468
+	Synchroni&ze with Enterprise 3000 : 33476
+	Report &Writer... : 33020
+	Manufacturing Output Validation... : 33778
+
++&Window
+	&New : 57648
+	&Cascade : 57650
+	Tile &Horizontally : 57651
+	&Tile Vertically : 57652
+	&1 A920MAX-MAIN-V56 : 65280
+
++&Help
+	&Contents
+		&Automation... : 33818
+		&Expedition PCB... : 57667
+		&Expedition PCB (DFL Mode) : 33525
+	&Tip of the Day... : 32955
+	&Product Support... : 32954
+	Expedition PCB Online &Support... : 32957
+	&About Expedition PCB... : 32953
+
