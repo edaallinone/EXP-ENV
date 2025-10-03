@@ -1,0 +1,1 @@
+application.gui.activemode = 0

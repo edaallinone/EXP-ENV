@@ -1,0 +1,1 @@
+application.gui.ProcessCommand "Edit->Fix"'32866'"Edit->Fix"
