@@ -75,7 +75,7 @@ sub main()
 	Dim pcbComps, pcbComp, pcbCompRef, pcbCompX, pcbCompY, pcbCompSide, CompSide, pcbCompRot
 	Dim Msg, i, pcbUnits, Units
 	Set fso = CreateObject("Scripting.FileSystemObject")
-	EditBoxFileName = Inputbox("you enter F8"& vbcrlf &"please input the filename for GetXY position",EditBoxFileName)
+	EditBoxFileName = Inputbox("you enter cg"& vbcrlf &"please input the filename for GetXY position",EditBoxFileName)
 	outputFileName = EditBoxFileName & ".txt"
 	If outputFileName = "" Then
 		Msg = "The file name was not specified."
