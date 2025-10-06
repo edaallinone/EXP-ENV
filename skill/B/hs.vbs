@@ -74,7 +74,7 @@ sub main()
 	End If	
 	
 	'// TODO
-	hcfile = root & "\data\hc.txt"
+	hcfile = root & "\config\data\hc.txt"
 	initDict
 	doc.currentunit =4 'mm
 	dim usrLyrObj
