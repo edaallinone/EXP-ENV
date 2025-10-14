@@ -98,7 +98,7 @@ sub main()
 	If pcbUnits = 4 Then
 		Units = "mm"
 		End If	
-	If pcbUnits = 4 Then
+	If pcbUnits = 5 Then
 		Units = "um"
 		End If	
 	outputString = ".units " & Units
